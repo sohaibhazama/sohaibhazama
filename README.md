@@ -4,7 +4,7 @@
 ## Software Engineer
 I'm a Software Engineer at the Alabama Office of Information Technology. I'm passionate about programming, mathematics, and science. I'm interested in Software Engineering, Computational Mathematics, and Computational Science.
 
-Skills: C++ / Python / C# / .NET Backend Development / Azure / Machine Learning / Computer Graphics / GPU Programming / Parallel Programming / Linux / JavaScript / SQL Server / Enterprise Government Systems
+Skills: C++ / Python / C# / .NET Backend Development / Azure / Machine Learning / Computer Graphics / GPU Programming / Parallel Programming / Linux / JavaScript / SQL Server / Cybersecurity / Application Security
 
 Topics: csharp, dotnet, aspnet-core, rest-api, cybersecurity, application-security, sql-server, agile, open-source, software-architecture.
 
