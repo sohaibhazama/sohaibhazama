@@ -1,5 +1,5 @@
 # Hi there, I'm Sohaib Hazama
-## Software Engineer | .NET | Backend Development | Cybersecurity
+## Software Engineer | .NET | Backend Engineering | Cybersecurity
 
 I'm a Software Engineer at the Alabama Office of Information Technology (OIT), specializing in enterprise application development, backend engineering, and database technologies.
 
